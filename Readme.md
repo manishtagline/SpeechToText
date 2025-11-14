@@ -1,4 +1,4 @@
-# Whisper-Cpp Java Stream Example
+# Whisper-Cpp Java Stream 
 
 This Java application demonstrates how to run whisper-stream from [whisper-cpp](https://github.com/ggerganov/whisper.cpp) on macOS. It streams audio from your microphone and prints live transcriptions to the console.
 
